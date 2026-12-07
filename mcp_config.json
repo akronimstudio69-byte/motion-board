@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "motion-board": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/server.mjs",
+        "--data_dir=${PLUGIN_DATA}",
+        "--version=1.3.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "motion-board",
+  "displayName": "Motion Board",
+  "version": "1.3.0",
+  "description": "Режиссёрская раскадровка видеороликов (Remotion / YouTube 16:9 / Reels 9:16): бесконечный холст по сценам, мгновенный HTTP Range стриминг локальных MP4 со звуком, Play Scene, статусы и пин-комментарии с таймкодом паузы.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Открой Motion Board и разложи раскадровку ролика по сценам",
+    "Загрузи шоты сцены на Motion Board с таймкодами, репликами и тегами приёмов",
+    "Проверь мои комментарии и статусы шотов на Motion Board и внеси правки"
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+.board/
+.motion-board/
+dist.bak-*/
+src.bak-*/
+.claude/
